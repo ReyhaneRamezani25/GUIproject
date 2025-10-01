@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Embedded UI Admin</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <div class="sidebar" id="menuSidebar">
+      <h1>Menu</h1>
+      <div id="authStatus" style="font-size: 0.9rem; opacity: 0.9; margin-top: 8px;"></div>
+    </div>
+    <div class="content">
+      <button class="fetchdata" id="fetchBtn"  disabled>Get</button>
+      <div id="settingsContainer"></div>
+    </div>
+  </div>
+
+  <script src="/src/webServer.js"></script>
+</body>
+</html>
